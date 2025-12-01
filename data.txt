@@ -1,0 +1,3 @@
+Ini adalah contoh isi file.
+Baris kedua: program menulis lalu membaca file.
+Semoga tugas ini membantu :)
